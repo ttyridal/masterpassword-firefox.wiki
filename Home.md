@@ -31,7 +31,13 @@ When you first open masterpassword on a localized domain, that domain will be su
 If you have several accounts at a domain, it is suggested to prefix the site name with something like "username@" (ie myself@google.com). The site name in masterpassword will change to a dropdown if you have multiple variants.
 
 # OS password vault integration
-OSes like Linux and OSX (unfortunately not Windows) contains an encrypted database for storing
-passwords. The Masterpassword for Firefox addon can make use of this for storing the master key.
-It is convenient, but please note that, in the authors opinion, this will lessen your
-password security. Read more [here](https://github.com/ttyridal/masterpassword-firefox/blob/master/README.md#kwallet-gnome-keyring-security)
+The plugin can store your master key in your OS' key store (ie GNOME Keyring, KWallet, OSX Keychain or Windows Password Vault). This feature is disabled by default and must be enabled in the addon preferences menu.
+
+Keeping your passwords in MasterPassword is relatively secure, given that your master key is not easily guessed.
+
+These system password vaults have a varying degree of protection (encrypted on disk etc), but are generally not
+protecting you from attacks while you are logged in (typically, any program can access all passwords). Some (hey
+windows) even "roam" your password by default. Sounds nice, but that basically means that your passwords are floating
+around the internet, hopefully well encrypted.
+
+In summary, your master key is kept safest when stored only between your ears. If you, however, accept the risks, it is quite convenient and the feature is there for you.
