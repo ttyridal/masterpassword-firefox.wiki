@@ -1,12 +1,12 @@
 # A bright new world
-Mozilla is making fundamental changes to how addons like MasterPassword for firefox are written and work.
+Mozilla is making [fundamental changes](https://blog.mozilla.org/addons/2015/08/21/the-future-of-developing-firefox-add-ons/) to how addons like MasterPassword for firefox are written and work.
 This means that some features have to change, some are more difficult to implement, and some may be impossible.
 
 In MasterPassword for Firefox's case the following areas are problematic:
 
 ## Credential Store
 Saving the master key in os' credential store (keyring, kwallet, etc) will need to install an 
-external program going forward.
+external helper program going forward.
 
 [[NativeBridge-Linux]]
 
