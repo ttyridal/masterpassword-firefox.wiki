@@ -8,9 +8,9 @@ In MasterPassword for Firefox's case the following areas are problematic:
 Saving the master key in os' credential store (keyring, kwallet, etc) will need to install an 
 external helper program going forward.
 
-[[NativeBridge-Linux]]
-
-Windows and Mac versions are not yet available
+* [[NativeBridge-Linux]]
+* [[NativeBridge-Windows]]
+* NativeBridge-OSX (not yet available)
 
 ## Keyboard shortcut
 The shortcut (Alt-Shift-P on linux/windows, Ctrl-Shift-P on mac) is not configurable from the plugin,
