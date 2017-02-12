@@ -1,5 +1,3 @@
-#Webextension NativeBridge for KWallet / Gnome Keyring
-
 download: [pwvault_gateway_dbus.py](https://raw.githubusercontent.com/ttyridal/masterpassword-firefox/webextension_port/native_bridge/linux_dbus/pwvault_gateway_dbus.py)
 
 and run it with 
