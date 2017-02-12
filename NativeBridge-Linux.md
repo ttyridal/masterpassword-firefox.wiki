@@ -10,8 +10,7 @@ for Gnome Keyring or
 ```
 python pwvault_gateway_dbus.py install firefox kde
 ```
-for kde
-
+for kde KWallet (kde4 and kde5 supported)
 
 This will install the binary at `~/bin` and necessary configurations at `~/.mozilla/...`
 
