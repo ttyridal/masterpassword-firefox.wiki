@@ -4,7 +4,7 @@ Refer to the OS of your choice:
 
 * [[NativeBridge-Linux]]
 * [[NativeBridge-Windows]]
-* NativeBridge-OSX (not yet available)
+* [[NativeBridge-OSX]]
 
 #troubleshooting
 
