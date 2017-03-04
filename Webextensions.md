@@ -10,7 +10,7 @@ external helper program going forward.
 
 * [[NativeBridge-Linux]]
 * [[NativeBridge-Windows]]
-* NativeBridge-OSX (not yet available)
+* [[NativeBridge-OSX]]
 
 ## Keyboard shortcut
 The shortcut (Alt-Shift-P on linux/windows, Ctrl-Shift-P on mac) is not configurable from the plugin,
