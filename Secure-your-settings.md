@@ -6,7 +6,7 @@
 
 
 ## OS password vault integration
-The plugin can store your master key in your OS' key store (ie GNOME Keyring, KWallet, OSX Keychain or Windows Password Vault). This feature is disabled by default and must be enabled in the addon preferences menu.
+The plugin can store your master key in your OS' key store (ie GNOME Keyring, KWallet, OSX Keychain or Windows Password Vault). This feature is disabled by default. You'll need to download additional software (see [[Key-vault-troubleshooting]]), and enable the feature in the addon preferences menu.
 
 Keeping your passwords in MasterPassword is relatively secure, given that your master key is not easily guessed.
 
