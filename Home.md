@@ -1,3 +1,5 @@
+<img align="right" src="https://lh3.googleusercontent.com/0FpZmWwnKfNOjLbzfFhuAe0mcbIC4rBPQJvVZhch3AKDE_WYq_InDW8cY7WNBJKd9xTWrPivyQ=s220-h140-e365">
+
 Welcome to the masterpassword for Firefox wiki!
 
 This is a Firefox addon implementing the masterpassword algorithm invented by Maarten Billemont. You can visit his website at [masterpasswordapp.com](http://masterpasswordapp.com).
