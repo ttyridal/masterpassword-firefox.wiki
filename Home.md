@@ -34,16 +34,3 @@ If you have several accounts at a domain, it is suggested to prefix the site nam
 
 # Algorithm versions and compatibility
 The MasterPassword algorithm has gone through several revisions as bugs and unfortunate design descisions have been discovered. This addon implements v3 of the algorithm. You should have no problem interoperating with other apps using the same version. Additionally you will get the same passwords for apps using the v2, as long as your master user name only contains [ascii](https://en.wikipedia.org/wiki/ASCII) letters, numbers and symbols. In particular that means you should avoid non english/latin characters like æ,ø,å,ß,€ and similar in your name, if you need to mix v2 and v3.
-
-
-# OS password vault integration
-The plugin can store your master key in your OS' key store (ie GNOME Keyring, KWallet, OSX Keychain or Windows Password Vault). This feature is disabled by default and must be enabled in the addon preferences menu.
-
-Keeping your passwords in MasterPassword is relatively secure, given that your master key is not easily guessed.
-
-These system password vaults have a varying degree of protection (encrypted on disk etc), but are generally not
-protecting you from attacks while you are logged in (typically, any program can access all passwords). Some (hey
-windows) even "roam" your password by default. Sounds nice, but that basically means that your passwords are floating
-around the internet, hopefully well encrypted.
-
-In summary, your master key is kept safest when stored only between your ears. If you, however, accept the risks, it is quite convenient and the feature is there for you.
