@@ -20,3 +20,8 @@ Download from the Mozilla addon store:
 * [Latest stable](https://addons.mozilla.org/firefox/downloads/latest/583040/addon-583040-latest.xpi)
 
 or from the [github release pages](https://github.com/ttyridal/masterpassword-firefox/releases)
+
+# Legacy API warning
+![mozilla legacy api warning](https://user-images.githubusercontent.com/726063/27158318-54aa6456-5134-11e7-80a1-89cd1f5afbdc.png)
+
+Don't worry. Masterpassword for Firefox has been rewritten for the new webextension API. The warning is currently present because the stable version is a duo-release to transition existing users over to webextension. A pure webextensions version will be released well ahead of time for Firefox 57
