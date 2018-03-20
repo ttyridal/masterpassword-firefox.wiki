@@ -6,7 +6,7 @@ Refer to the OS of your choice:
 * [[NativeBridge-Windows]]
 * [[NativeBridge-OSX]]
 
-#troubleshooting
+# troubleshooting
 
 * Did you install the helper software?
 
