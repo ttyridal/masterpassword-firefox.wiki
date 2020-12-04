@@ -1,5 +1,7 @@
 download: [pwvault_gateway_dbus.py](https://raw.githubusercontent.com/ttyridal/masterpassword-firefox/master/native_bridge/linux_dbus/pwvault_gateway_dbus.py)
 
+(on newer systems where python2 is not installed, you may need the `python-is-python3` package)
+
 and run it with: (note: replace `firefox` with `chrome` or `all` below, if installing for chrome/both)
 ```
 python pwvault_gateway_dbus.py install gnome firefox
