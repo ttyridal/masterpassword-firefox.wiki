@@ -20,8 +20,3 @@ Download from the Mozilla addon store:
 * [Latest stable](https://addons.mozilla.org/firefox/downloads/latest/583040/addon-583040-latest.xpi)
 
 or from the [github release pages](https://github.com/ttyridal/masterpassword-firefox/releases)
-
-# Legacy API warning and firefox v57 (nightly users)
-![mozilla legacy api warning](https://user-images.githubusercontent.com/726063/27158318-54aa6456-5134-11e7-80a1-89cd1f5afbdc.png)
-
-The latest beta (v2.2.1) is built as a webextension and fully supports firefox v57.
