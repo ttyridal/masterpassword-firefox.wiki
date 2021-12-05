@@ -2,7 +2,7 @@
 
 Welcome to the masterpassword for Browsers wiki!
 
-This is a browser extension implementing the masterpassword algorithm invented by Maarten Billemont. You can visit his website at [whats a password by M.Billemont](https://spectre.app/blog/2021-02-04-whats-a-password/).
+This is a browser extension implementing the masterpassword algorithm invented by Maarten Billemont. You read about it in his article "[whats a password](https://spectre.app/blog/2021-02-04-whats-a-password/)".
 
 **Please note that this plugin is not affiliated with mr Billemont**
 
