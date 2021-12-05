@@ -15,8 +15,8 @@ One of MasterPasswords strong points is that neither the master or site password
 
 
 # Installation
-Download from the Mozilla addon store: 
-* [Latest beta](https://addons.mozilla.org/firefox/downloads/latest-beta/583040/addon-583040-latest.xpi)
-* [Latest stable](https://addons.mozilla.org/firefox/downloads/latest/583040/addon-583040-latest.xpi)
+Download from your favorite store: 
+* [Firefox store](https://addons.mozilla.org/en-US/firefox/addon/masterpassword-firefox/?utm_source=addons.mozilla.org&utm_medium=referral&utm_content=search)
+* [Chrome store](https://chrome.google.com/webstore/detail/masterpassword-for-chrome/hifbblnjfcimjnlhibannjoclibgedmd?hl=en-US&gl=US)
 
 or from the [github release pages](https://github.com/ttyridal/masterpassword-firefox/releases)
