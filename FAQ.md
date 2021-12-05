@@ -1,3 +1,6 @@
+# I can't find the addon?
+On Chrome and Chromium (Edge) based browsers, you will need to enable the addon before you can use it. see [here](https://raw.githubusercontent.com/ttyridal/masterpassword-firefox/master/web_resources/enable-it-chrome.jpg) how to find it.
+
 # Privacy mode
 This addon is marked as respecting privacy mode.  When used from a private window no username or site settings will be stored. (note that settings -> privacy -> "firefox will never remember history" makes all your browsing considered private)
 
