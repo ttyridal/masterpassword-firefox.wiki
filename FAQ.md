@@ -1,6 +1,9 @@
 # Privacy mode
 This addon is marked as respecting privacy mode.  When used from a private window no username or site settings will be stored. (note that settings -> privacy -> "firefox will never remember history" makes all your browsing considered private)
 
+Regardless, you will have to manually enable this addon for use in private / incognito browsing.
+see example for [firefox](https://raw.githubusercontent.com/ttyridal/masterpassword-firefox/master/web_resources/enable_privatebrowsing.jpg) or [chrome](https://raw.githubusercontent.com/ttyridal/masterpassword-firefox/master/web_resources/enable_incognito.jpg).  You'll find this in the extension / addon settings menu
+
 # Changing the site name
 Many sites (like google) have localized url's (google.de, google.co.uk etc). It is recommended that you use the global (ie google.com) as the site name in such cases.
 
