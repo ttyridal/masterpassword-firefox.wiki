@@ -18,5 +18,5 @@ One of MasterPasswords strong points is that neither the master or site password
 Download from your favorite store: 
 * [Firefox store](https://addons.mozilla.org/en-US/firefox/addon/masterpassword-firefox/?utm_source=addons.mozilla.org&utm_medium=referral&utm_content=search)
 * [Chrome store](https://chrome.google.com/webstore/detail/masterpassword-for-chrome/hifbblnjfcimjnlhibannjoclibgedmd?hl=en-US&gl=US)
-
+* [Edge store](https://microsoftedge.microsoft.com/addons/detail/masterpassword-for-edge/hhlpgmeeiabedlfldelibppckcfdkilp)
 or from the [github release pages](https://github.com/ttyridal/masterpassword-firefox/releases)
