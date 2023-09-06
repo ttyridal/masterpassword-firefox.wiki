@@ -19,3 +19,6 @@ Alternatively you can install the bridge for all users by adding the keyword `--
 ```
 sudo python pwvault_gateway_dbus.py install --global [gnome/kwallet] firefox
 ```
+
+Installing for chrome should also work for other chromium based browsers, like Edge or Vivaldi.
+
